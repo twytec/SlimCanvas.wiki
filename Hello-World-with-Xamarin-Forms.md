@@ -76,5 +76,32 @@ Open in your portable project the MainPage.xaml file and add a Grid with name
 Open MainPage.xaml.cs and edit this file
 
 ```C#
+public MainPage()
+{
+    InitializeComponent();
 
+    SlimCanvas.XF.SlimCanvasXF slim = new SlimCanvas.XF.SlimCanvasXF();
+    rootGrid.Children.Add(slim);
+    slim.CanvasLoaded += Slim_CanvasLoaded;
+}
+
+private void Slim_CanvasLoaded(SlimCanvas.Canvas slimCanvasPCL)
+{
+    //Portable Canvas
+    var canvas = slimCanvasPCL;
+    canvas.Background = new SlimCanvas.View.SolidColorBrush(SlimCanvas.Color.White);
+
+    //Create new Textblock
+    SlimCanvas.View.Controls.TextBlock tb = new SlimCanvas.View.Controls.TextBlock()
+    {
+        Text = "Hallo World",
+        FontSize = 30,
+        Color = SlimCanvas.Color.DarkGray,
+        HorizontalAlignment = SlimCanvas.View.Controls.EnumTypes.HorizontalAlignment.Center,
+        VerticalAlignment = SlimCanvas.View.Controls.EnumTypes.VerticalAlignment.Center
+    };
+
+    //Add TextBlock to Canvas
+    canvas.Children.Add(tb);
+}
 ```
