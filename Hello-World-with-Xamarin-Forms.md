@@ -1,15 +1,15 @@
 ### Hello World with Xamarin Forms
 
-Create new project in Visual Studio with Cross-Platform App template. Set Blank App, UI Technology Xamarin.Forms ans Code Sharing Strategy Portable Class Library. 
+Create new project in Visual Studio with Cross-Platform App template. Set Blank App, UI Technology Xamarin.Forms and Code Sharing Strategy Portable Class Library. 
 
-Open Nuget Package Manager and browse TWyTec.SlimCanvas.XF. Install [SlimCanvas](https://www.nuget.org/packages/TWyTec.SlimCanvas.XF/) to each platform
+Open Nuget Package Manager and Browse TWyTec.SlimCanvas.XF. Install [SlimCanvas](https://www.nuget.org/packages/TWyTec.SlimCanvas.XF/) to each platform
 
 ![Nuget SlimCanvas.XF](https://github.com/twytec/SlimCanvas/blob/master/NugetSlimCanvasXF.PNG?raw=true)
 
 **Initialize SlimCanvas in each platform**
 
 On Android:
-Open MainActivity and edit OnCreate methode
+Open MainActivity and edit OnCreate method
 
 ```C#
 protected override void OnCreate(Bundle bundle)
@@ -28,7 +28,7 @@ protected override void OnCreate(Bundle bundle)
 ```
 
 On iOS:
-Open AppDelegate and edit FinishedLaunching methode
+Open AppDelegate and edit FinishedLaunching method
 
 ```C#
 public override bool FinishedLaunching(UIApplication app, NSDictionary options)
@@ -44,7 +44,7 @@ public override bool FinishedLaunching(UIApplication app, NSDictionary options)
 ```
 
 On UWP:
-Open MainPage.xaml.cs and edit MainPage methode
+Open MainPage.xaml.cs and edit MainPage method
 
 ```C#
 public MainPage()
