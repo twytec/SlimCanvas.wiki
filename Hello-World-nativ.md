@@ -14,7 +14,7 @@ Edit LinearLayout to
     android:id="@+id/root" />
 ```
 
-Open MainActivity.cs file and edit OnCreate methode to
+Open MainActivity.cs file and edit OnCreate method to
 
 ```C#
 protected override void OnCreate(Bundle bundle)
@@ -102,7 +102,7 @@ Open MainPage.xaml file and give the Grid a name
 </Grid>
 ```
 
-Open MainPage.xaml.cs file and edit MainPage methode
+Open MainPage.xaml.cs file and edit MainPage method
 
 ```C#
 public MainPage()
